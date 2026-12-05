@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Google 服務帳戶金鑰（等同密碼，絕對不要上傳）
+credentials.json
